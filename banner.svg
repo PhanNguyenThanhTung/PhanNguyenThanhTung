@@ -57,7 +57,7 @@
   </g>
 
   <!-- CPU/Microchip Graphic in the Center-Right -->
-  <g transform="translate(560, 45)" opacity="0.8">
+  <g transform="translate(580, 45)" opacity="0.8">
     <!-- Chip Body -->
     <rect x="15" y="15" width="80" height="80" rx="8" fill="#141d30" stroke="#00f2fe" stroke-width="2" filter="url(#glow)" />
     <rect x="25" y="25" width="60" height="60" rx="4" fill="#0d1524" stroke="url(#red-neon)" stroke-width="1" />
@@ -72,25 +72,14 @@
     <!-- Right Pins -->
     <path d="M 95 30 L 105 30 M 95 43 L 105 43 M 95 56 L 105 56 M 95 69 L 105 69 M 95 82 L 105 82" stroke="#00f2fe" stroke-width="2" />
     
-    <!-- Core Icon/Symbol (like an MCU/CPU core) -->
+    <!-- Core Icon/Symbol -->
     <text x="55" y="62" font-family="'Segoe UI', Roboto, sans-serif" font-weight="bold" font-size="16" fill="#ffffff" text-anchor="middle" letter-spacing="1">MCU</text>
   </g>
 
-  <!-- Typography / Text (Left Aligned for beautiful layout) -->
+  <!-- Typography / Text (Slogan Only) -->
   <g transform="translate(60, 0)">
-    <!-- Name -->
-    <text x="0" y="90" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="32" fill="#ffffff" letter-spacing="1.5">
-      PHAN NGUYEN THANH TUNG
-    </text>
-    
-    <!-- Title / Subtitle -->
-    <text x="0" y="125" font-family="'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="16" fill="url(#blue-neon)" letter-spacing="4">
-      EMBEDDED FIRMWARE ENGINEER
-    </text>
-    
-    <!-- Core tagline -->
-    <text x="0" y="155" font-family="'Segoe UI', Roboto, sans-serif" font-weight="300" font-size="12" fill="#8b9bb4" letter-spacing="1">
-      Specializing in Microcontrollers, Firmware Design &amp; IoT
+    <text x="0" y="115" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="28" fill="#ffffff" letter-spacing="1.5">
+      Together we advance embedded systems
     </text>
   </g>
 
