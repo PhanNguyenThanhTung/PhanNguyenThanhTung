@@ -38,7 +38,7 @@
   </g>
 
   <!-- Abstract Circuit Lines (Background Detail) -->
-  <g opacity="0.3">
+  <g opacity="0.25">
     <!-- Blue circuit paths -->
     <path d="M 50 100 L 150 100 L 200 50 L 350 50" fill="none" stroke="url(#blue-neon)" stroke-width="2" filter="url(#glow)" />
     <circle cx="50" cy="100" r="4" fill="#00f2fe" />
@@ -56,31 +56,10 @@
     <circle cx="680" cy="50" r="3" fill="#ff0844" />
   </g>
 
-  <!-- CPU/Microchip Graphic in the Center-Right -->
-  <g transform="translate(580, 45)" opacity="0.8">
-    <!-- Chip Body -->
-    <rect x="15" y="15" width="80" height="80" rx="8" fill="#141d30" stroke="#00f2fe" stroke-width="2" filter="url(#glow)" />
-    <rect x="25" y="25" width="60" height="60" rx="4" fill="#0d1524" stroke="url(#red-neon)" stroke-width="1" />
-    
-    <!-- Chip Pins -->
-    <!-- Top Pins -->
-    <path d="M 30 15 L 30 5 M 43 15 L 43 5 M 56 15 L 56 5 M 69 15 L 69 5 M 82 15 L 82 5" stroke="#00f2fe" stroke-width="2" />
-    <!-- Bottom Pins -->
-    <path d="M 30 95 L 30 105 M 43 95 L 43 105 M 56 95 L 56 105 M 69 95 L 69 105 M 82 95 L 82 105" stroke="#00f2fe" stroke-width="2" />
-    <!-- Left Pins -->
-    <path d="M 15 30 L 5 30 M 15 43 L 5 43 M 15 56 L 5 56 M 15 69 L 5 69 M 15 82 L 5 82" stroke="#00f2fe" stroke-width="2" />
-    <!-- Right Pins -->
-    <path d="M 95 30 L 105 30 M 95 43 L 105 43 M 95 56 L 105 56 M 95 69 L 105 69 M 95 82 L 105 82" stroke="#00f2fe" stroke-width="2" />
-    
-    <!-- Core Icon/Symbol -->
-    <text x="55" y="62" font-family="'Segoe UI', Roboto, sans-serif" font-weight="bold" font-size="16" fill="#ffffff" text-anchor="middle" letter-spacing="1">MCU</text>
-  </g>
-
-  <!-- Typography / Text (Slogan Only) -->
-  <g transform="translate(60, 0)">
-    <text x="0" y="115" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="28" fill="#ffffff" letter-spacing="1.5">
-      Together we advance embedded systems
-    </text>
+  <!-- Typography / Text (Slogan Only, smaller, split into two lines, positioned on the right side) -->
+  <g font-family="'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="22" letter-spacing="1">
+    <text x="740" y="95" text-anchor="end" fill="#ffffff" opacity="0.9">Together we advance</text>
+    <text x="740" y="125" text-anchor="end" fill="url(#blue-neon)">embedded systems</text>
   </g>
 
   <!-- Subtle Bottom accent line -->
