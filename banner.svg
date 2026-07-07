@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="100%">
+  <!-- Definitions for gradients and shadows -->
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d" />
+      <stop offset="100%" stop-color="#070a13" />
+    </linearGradient>
+    
+    <!-- Neon Blue Gradient -->
+    <linearGradient id="blue-neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="100%" stop-color="#4facfe" />
+    </linearGradient>
+
+    <!-- Neon Red/Orange Gradient -->
+    <linearGradient id="red-neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff0844" />
+      <stop offset="100%" stop-color="#ffb199" />
+    </linearGradient>
+
+    <!-- Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="200" fill="url(#bg-grad)" rx="10" />
+
+  <!-- Grid Pattern for Tech Feel -->
+  <g opacity="0.07">
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#ffffff" stroke-width="0.5" />
+    </pattern>
+    <rect width="800" height="200" fill="url(#grid)" />
+  </g>
+
+  <!-- Abstract Circuit Lines (Background Detail) -->
+  <g opacity="0.3">
+    <!-- Blue circuit paths -->
+    <path d="M 50 100 L 150 100 L 200 50 L 350 50" fill="none" stroke="url(#blue-neon)" stroke-width="2" filter="url(#glow)" />
+    <circle cx="50" cy="100" r="4" fill="#00f2fe" />
+    <circle cx="350" cy="50" r="3" fill="#4facfe" />
+    
+    <path d="M 120 150 L 180 150 L 210 120 L 280 120" fill="none" stroke="url(#blue-neon)" stroke-width="1.5" />
+    <circle cx="120" cy="150" r="3" fill="#00f2fe" />
+
+    <!-- Red circuit paths (Right side) -->
+    <path d="M 750 100 L 650 100 L 600 150 L 450 150" fill="none" stroke="url(#red-neon)" stroke-width="2" filter="url(#glow)" />
+    <circle cx="750" cy="100" r="4" fill="#ff0844" />
+    <circle cx="450" cy="150" r="3" fill="#ffb199" />
+
+    <path d="M 680 50 L 620 50 L 590 80 L 520 80" fill="none" stroke="url(#red-neon)" stroke-width="1.5" />
+    <circle cx="680" cy="50" r="3" fill="#ff0844" />
+  </g>
+
+  <!-- CPU/Microchip Graphic in the Center-Right -->
+  <g transform="translate(560, 45)" opacity="0.8">
+    <!-- Chip Body -->
+    <rect x="15" y="15" width="80" height="80" rx="8" fill="#141d30" stroke="#00f2fe" stroke-width="2" filter="url(#glow)" />
+    <rect x="25" y="25" width="60" height="60" rx="4" fill="#0d1524" stroke="url(#red-neon)" stroke-width="1" />
+    
+    <!-- Chip Pins -->
+    <!-- Top Pins -->
+    <path d="M 30 15 L 30 5 M 43 15 L 43 5 M 56 15 L 56 5 M 69 15 L 69 5 M 82 15 L 82 5" stroke="#00f2fe" stroke-width="2" />
+    <!-- Bottom Pins -->
+    <path d="M 30 95 L 30 105 M 43 95 L 43 105 M 56 95 L 56 105 M 69 95 L 69 105 M 82 95 L 82 105" stroke="#00f2fe" stroke-width="2" />
+    <!-- Left Pins -->
+    <path d="M 15 30 L 5 30 M 15 43 L 5 43 M 15 56 L 5 56 M 15 69 L 5 69 M 15 82 L 5 82" stroke="#00f2fe" stroke-width="2" />
+    <!-- Right Pins -->
+    <path d="M 95 30 L 105 30 M 95 43 L 105 43 M 95 56 L 105 56 M 95 69 L 105 69 M 95 82 L 105 82" stroke="#00f2fe" stroke-width="2" />
+    
+    <!-- Core Icon/Symbol (like an MCU/CPU core) -->
+    <text x="55" y="62" font-family="'Segoe UI', Roboto, sans-serif" font-weight="bold" font-size="16" fill="#ffffff" text-anchor="middle" letter-spacing="1">MCU</text>
+  </g>
+
+  <!-- Typography / Text (Left Aligned for beautiful layout) -->
+  <g transform="translate(60, 0)">
+    <!-- Name -->
+    <text x="0" y="90" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="32" fill="#ffffff" letter-spacing="1.5">
+      PHAN NGUYEN THANH TUNG
+    </text>
+    
+    <!-- Title / Subtitle -->
+    <text x="0" y="125" font-family="'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="16" fill="url(#blue-neon)" letter-spacing="4">
+      EMBEDDED FIRMWARE ENGINEER
+    </text>
+    
+    <!-- Core tagline -->
+    <text x="0" y="155" font-family="'Segoe UI', Roboto, sans-serif" font-weight="300" font-size="12" fill="#8b9bb4" letter-spacing="1">
+      Specializing in Microcontrollers, Firmware Design &amp; IoT
+    </text>
+  </g>
+
+  <!-- Subtle Bottom accent line -->
+  <rect x="0" y="196" width="800" height="4" fill="url(#blue-neon)" />
+</svg>
