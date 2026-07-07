@@ -57,9 +57,9 @@
   </g>
 
   <!-- Typography / Text (Slogan Only, smaller, split into two lines, positioned on the right side) -->
-  <g font-family="'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="22" letter-spacing="1">
-    <text x="740" y="95" text-anchor="end" fill="#ffffff" opacity="0.9">Together we advance</text>
-    <text x="740" y="125" text-anchor="end" fill="url(#blue-neon)">embedded systems</text>
+  <g font-family="'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="16" letter-spacing="1">
+    <text x="740" y="98" text-anchor="end" fill="#ffffff" opacity="0.9">Connecting Hardware</text>
+    <text x="740" y="122" text-anchor="end" fill="url(#blue-neon)">&amp; Software</text>
   </g>
 
   <!-- Subtle Bottom accent line -->
