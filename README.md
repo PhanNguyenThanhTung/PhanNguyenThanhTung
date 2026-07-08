@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=PhanNguyenThanhTung&color=53b9e6&style=flat-square" alt="Profile Views">
-</p>
-
-<p align="center">
   <img src="./banner.svg" alt="Banner" width="100%">
 </p>
 
