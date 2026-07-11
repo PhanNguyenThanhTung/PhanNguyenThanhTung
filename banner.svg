@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="100%">
   <defs>
-    <!-- Radiant Red Gradient -->
-    <radialGradient id="red-radiant" cx="50%" cy="50%" r="75%">
-      <stop offset="0%" stop-color="#ff3366" />
-      <stop offset="55%" stop-color="#800c26" />
-      <stop offset="100%" stop-color="#2a020a" />
+    <!-- Radiant Blue-Black Gradient -->
+    <radialGradient id="blue-radiant" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#0f2b5c" />
+      <stop offset="60%" stop-color="#0a1526" />
+      <stop offset="100%" stop-color="#030712" />
     </radialGradient>
   </defs>
 
@@ -14,14 +14,14 @@
     .text-slogan {
       font-family: 'Outfit', 'Inter', 'Segoe UI', -apple-system, sans-serif;
       font-weight: 800;
-      font-size: 16px;
+      font-size: 13px;
       letter-spacing: 4px;
       fill: #ffffff;
     }
   </style>
 
   <!-- Background -->
-  <rect width="800" height="200" fill="url(#red-radiant)" />
+  <rect width="800" height="200" fill="url(#blue-radiant)" />
 
   <!-- Simple Geometric Pattern (Blueprint/Technical style) -->
   <g stroke="#ffffff" stroke-width="0.5" opacity="0.08">
@@ -45,13 +45,13 @@
   <!-- Centered Content (No Name, Smaller Slogan) -->
   <!-- Slogan (2 words, 2 words, 2 words) -->
   <text x="400" y="106" text-anchor="middle" class="text-slogan">
-    <tspan fill="#ffffff">KEEP LEARNING</tspan>
-    <tspan fill="#ff3366" font-weight="500">  •  </tspan>
-    <tspan fill="#ffffff">KEEP GROWING</tspan>
-    <tspan fill="#ff3366" font-weight="500">  •  </tspan>
-    <tspan fill="#ffffff">KEEP BUILDING</tspan>
+    <tspan fill="#ffffff">KEEP </tspan><tspan fill="#38bdf8">LEARNING</tspan>
+    <tspan fill="#38bdf8" font-weight="500">  •  </tspan>
+    <tspan fill="#ffffff">KEEP </tspan><tspan fill="#38bdf8">GROWING</tspan>
+    <tspan fill="#38bdf8" font-weight="500">  •  </tspan>
+    <tspan fill="#ffffff">KEEP </tspan><tspan fill="#38bdf8">BUILDING</tspan>
   </text>
 
   <!-- Clean Bottom Accent Line -->
-  <line x1="340" y1="126" x2="460" y2="126" stroke="#ff3366" stroke-width="1.5" opacity="0.6" />
+  <line x1="340" y1="126" x2="460" y2="126" stroke="#38bdf8" stroke-width="1.5" opacity="0.6" />
 </svg>
